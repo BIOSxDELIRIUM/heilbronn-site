@@ -64,16 +64,23 @@
   "exact_decimal": "0.0365298898800302164248471279615801122384728660",
   "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>386726293821797392786129</mn><msup><mi>x</mi><mn>16</mn></msup><mo>+</mo><mn>5390497410699904416698271</mn><msup><mi>x</mi><mn>15</mn></msup><mo>+</mo><mn>9150784972225868037074965</mn><msup><mi>x</mi><mn>14</mn></msup><mo>+</mo><mn>29882099349975917905402053</mn><msup><mi>x</mi><mn>13</mn></msup><mo>+</mo><mn>96907959773628435631853994</mn><msup><mi>x</mi><mn>12</mn></msup><mo>+</mo><mn>8630833231832902477977498</mn><msup><mi>x</mi><mn>11</mn></msup><mo>+</mo><mn>163485900461635219362256358</mn><msup><mi>x</mi><mn>10</mn></msup><mo>−</mo><mn>73728098063632444097933977</mn><msup><mi>x</mi><mn>9</mn></msup><mo>−</mo><mn>62591326820175894704348590</mn><msup><mi>x</mi><mn>8</mn></msup><mo>+</mo><mn>19409148088019531147406410</mn><msup><mi>x</mi><mn>7</mn></msup><mo>+</mo><mn>8189217351544212941245001</mn><msup><mi>x</mi><mn>6</mn></msup><mo>−</mo><mn>440725435064635936977209</mn><msup><mi>x</mi><mn>5</mn></msup><mo>−</mo><mn>172988796750685677368738</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>6949815954004975270119</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>907432336598652742572</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>61466944226230595232</mn><mi>x</mi><mo>+</mo><mn>1011466570038909840</mn></mrow></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "AlphaEvolve",
    "date": "June 2025"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "chappell-2026-polygons",
+  "title": "R. Chappell, Heilbronn configurations in squares and triangles (PDF, December 2026)",
+  "url": "https://zenodo.org/records/25134829/files/polygons.pdf"
+ },
  "coordinates_source": {
   "kind": "reconstructed",
   "ref": "heilbronn-site exact tie-system solve",
@@ -93,10 +100,16 @@
   {
    "date": "2026-09-15",
    "text": "coordinates replaced by the exact tie-system solution (30 decimals); value identified as the smallest positive root of 386726293821797392786129A¹⁶ + 5390497410699904416698271A¹⁵ + 9150784972225868037074965A¹⁴ + 29882099349975917905402053A¹³ + 96907959773628435631853994A¹² + 8630833231832902477977498A¹¹ + 163485900461635219362256358A¹⁰ − 73728098063632444097933977A⁹ − 62591326820175894704348590A⁸ + 19409148088019531147406410A⁷ + 8189217351544212941245001A⁶ − 440725435064635936977209A⁵ − 172988796750685677368738A⁴ + 6949815954004975270119A³ + 907432336598652742572A² − 61466944226230595232A + 1011466570038909840 = 0.036529889880030… (this site, from the symmetry-reduced tie system)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.03652988988003021642… and the optimal configuration is unique up to affine symmetries of the triangle. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "references": [
-  "alphaevolve-2025"
+  "alphaevolve-2025",
+  "chappell-2026-polygons",
+  "chappell-2026-verification"
  ],
  "verify": {
   "n": 11,

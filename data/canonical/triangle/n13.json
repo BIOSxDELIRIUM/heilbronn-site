@@ -64,16 +64,23 @@
   "exact_sympy": null,
   "minimal_polynomial": null
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "Tej Stead",
    "date": "July 2026"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "chappell-2026-polygons",
+  "title": "R. Chappell, Heilbronn configurations in squares and triangles (PDF, December 2026)",
+  "url": "https://zenodo.org/records/25134829/files/polygons.pdf"
+ },
  "coordinates_source": {
   "kind": "external",
   "ref": "this site's search campaign claims/01-record-triangle-n13",
@@ -97,9 +104,16 @@
   {
    "date": "2026-07",
    "text": "0.0265565 — Tej Stead, current record"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.02655652891977558013… and the optimal configuration is unique up to affine symmetries of the triangle. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
- "references": [],
+ "references": [
+  "chappell-2026-polygons",
+  "chappell-2026-verification"
+ ],
  "verify": {
   "n": 13,
   "triples_checked": 286,

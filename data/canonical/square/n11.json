@@ -84,9 +84,18 @@
   "reported": "Horizontally symmetric"
  },
  "notes": [],
- "changelog": [],
+ "changelog": [
+  {
+   "date": "2026-12-12",
+   "text": "The configuration found by Michael Goldberg is the unique maximizer up to square symmetries. Tomás Correia previously proved the sharp bound of 1/27. Uniqueness proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
  "references": [
-  "goldberg-1972"
+  "goldberg-1972",
+  "correia-2026-square11",
+  "schubr-2026-symmetric11",
+  "chappell-2026-polygons",
+  "chappell-2026-verification"
  ],
  "verify": {
   "n": 11,

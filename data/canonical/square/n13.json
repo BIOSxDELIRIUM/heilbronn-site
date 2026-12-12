@@ -64,16 +64,23 @@
   "exact_sympy": null,
   "minimal_polynomial": null
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "Peter Karpov",
    "date": "August 2011"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "chappell-2026-polygons",
+  "title": "R. Chappell, Heilbronn configurations in squares and triangles (PDF, December 2026)",
+  "url": "https://zenodo.org/records/25134829/files/polygons.pdf"
+ },
  "coordinates_source": {
   "kind": "reconstructed",
   "ref": "heilbronn-site reconstruct/reconstruct.py",
@@ -97,10 +104,16 @@
   {
    "date": "2026-08",
    "text": "0.0270199167 — in-basin tightening of Karpov's coordinates (this site)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum is 0.02701991666911136174… and the optimal configuration is unique up to square symmetries. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "references": [
-  "repo-spiralulam"
+  "repo-spiralulam",
+  "chappell-2026-polygons",
+  "chappell-2026-verification"
  ],
  "verify": {
   "n": 13,

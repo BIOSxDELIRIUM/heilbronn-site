@@ -64,16 +64,23 @@
   "exact_sympy": null,
   "minimal_polynomial": null
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "hendren-2026-convex13",
+  "title": "E. Hendren, Thirteen points and their convex hull: A sharp bound and affine uniqueness for Heilbronn's triangle problem, Zenodo (December 2026)",
+  "url": "https://doi.org/10.5281/zenodo.25130969"
+ },
  "coordinates_source": {
   "kind": "external",
   "ref": "Ethan Hendren, Thirteen points and their convex hull, Appendix C (https://doi.org/10.5281/zenodo.25130969). Verification package, record.py (https://doi.org/10.5281/zenodo.25131280).",
@@ -89,9 +96,16 @@
   "reported": "No symmetry"
  },
  "notes": [],
- "changelog": [],
+ "changelog": [
+  {
+   "date": "2026-12-12",
+   "text": "Ethan Hendren gives an AI-assisted computer proof of optimality and uniqueness up to affine maps and relabeling for the arrangement credited to David Cantrell (June 2007). The sharp ratio begins 0.030937207921620825597401129346…, with 19 minimum triangles. The author supplies exact certificates and replay code. Independent review is pending."
+  }
+ ],
  "references": [
-  "alphaevolve-2025"
+  "alphaevolve-2025",
+  "hendren-2026-convex13",
+  "hendren-2026-convex13-data"
  ],
  "verify": {
   "n": 13,

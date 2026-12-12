@@ -59,18 +59,33 @@
   "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
-  "minimal_polynomial": null
+  "minimal_polynomial": "9834496*x**6 + 1340928*x**4 + 182736*x**2 - 2187",
+  "exact_poly": {
+   "poly": "9834496*x**6 + 1340928*x**4 + 182736*x**2 - 2187",
+   "near": 0.10491538284,
+   "which": "unique positive",
+   "note": "from the cubic 7t³ + 3t² = 1 for the inner radius t, with πA = √3 t(1 − t)/4"
+  },
+  "exact_decimal": "0.0333956035708879223928109253851093686533070153",
+  "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>9834496</mn><msup><mi>x</mi><mn>6</mn></msup><mo>+</mo><mn>1340928</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>182736</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2187</mn></mrow></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "David Cantrell",
    "date": "2006–2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "chappell-2026-disks",
+  "title": "R. Chappell, Eleven and twelve points in a disk (PDF, December 2026)",
+  "url": "https://zenodo.org/records/25134829/files/disks.pdf"
+ },
  "coordinates_source": {
   "kind": "reconstructed",
   "ref": "heilbronn-site search/attack.py (circle variant)",
@@ -88,11 +103,18 @@
  "notes": [
   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
  ],
- "changelog": [],
+ "changelog": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is √3 t(1 − t)/(4π), where t is the positive root of 7t³ + 3t² = 1. The optimal configuration is unique up to disk symmetries. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
  "references": [
   "friedman-circles",
   "mathworld-heilbronn",
-  "yang-2026-disk"
+  "yang-2026-disk",
+  "chappell-2026-disks",
+  "chappell-2026-verification"
  ],
  "verify": {
   "n": 12,
