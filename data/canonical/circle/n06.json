@@ -40,13 +40,20 @@
   "exact_decimal": "0.137832223855448012377831624578242360349346620",
   "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><msqrt><mn>3</mn></msqrt></mrow><mrow><mrow><mn>4</mn><mi>π</mi></mrow></mrow></mfrac></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "hendren-2026-disk8",
+  "title": "E. Hendren, Eight points in a disk: the Heilbronn value ½ sin(π/7), Zenodo (November 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24616992"
+ },
  "coordinates_source": {
   "kind": "exact-construction",
   "ref": "data/sources/exact/constructions.py",
@@ -62,13 +69,21 @@
   "reported": null
  },
  "notes": [
-  "The inscribed regular hexagon, listed by Friedman without proof. Hendren (2026) derives optimality from Dress, Yang and Zeng's six-point bound (1995, as quoted by Yang and Zeng) and the maximal-area hexagon; no published statement with proof is known."
+  "The inscribed regular hexagon, listed by Friedman without proof. Optimality is a short corollary of Dress, Yang and Zeng's six-point bound 1/6 for convex bodies (1995) and the maximal-area inscribed hexagon, written out by Hendren (2026), who makes no first-proof claim. The bound 1/6 is also machine-checked in this site's Lean 4 project."
  ],
- "changelog": [],
+ "changelog": [
+  {
+   "date": "2026-12-14",
+   "text": "marked proven. Optimality follows from Dress, Yang and Zeng's six-point bound for convex bodies (1995) and the maximal-area inscribed hexagon, a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof."
+  }
+ ],
  "references": [
   "friedman-circles",
   "mathworld-heilbronn",
-  "hendren-2026-disk8"
+  "hendren-2026-disk8",
+  "dress-yang-zeng-1995",
+  "hendren-2026-small",
+  "stead-2026-lean-convex"
  ],
  "verify": {
   "n": 6,
