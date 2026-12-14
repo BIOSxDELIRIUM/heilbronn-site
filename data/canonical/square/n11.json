@@ -59,16 +59,23 @@
   "exact_decimal": "0.0370370370370370370370370370370370370370370370",
   "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>27</mn></mrow></mfrac></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "Michael Goldberg",
    "date": "1972"
   },
-  "proved": null,
+  "proved": {
+   "name": "Tomás Correia",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "correia-2026-square11",
+  "title": "T. Correia, The eleven-point Heilbronn value in the unit square is 1/27 (computer-assisted), Zenodo (December 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24895662"
+ },
  "coordinates_source": {
   "kind": "paper",
   "ref": "arXiv:2603.11107",
@@ -85,6 +92,10 @@
  },
  "notes": [],
  "changelog": [
+  {
+   "date": "2026-12-06",
+   "text": "Computer-assisted proof by Tomás Correia that 1/27 is optimal for eleven points in the unit square: an affine boundary reduction and an exact box cover. The author discloses AI assistance (OpenAI Codex). The proof has had independent machine review, part of it is formalized in Lean 4, and human review is pending."
+  },
   {
    "date": "2026-12-12",
    "text": "The configuration found by Michael Goldberg is the unique maximizer up to square symmetries. Tomás Correia previously proved the sharp bound of 1/27. Uniqueness proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
