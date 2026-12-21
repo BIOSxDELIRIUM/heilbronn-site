@@ -83,7 +83,15 @@
   "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
-  "minimal_polynomial": null
+  "minimal_polynomial": "-27 + 9504*x**2 + 11520*x**4 + 4096*x**6",
+  "exact_poly": {
+   "poly": "-27 + 9504*x**2 + 11520*x**4 + 4096*x**6",
+   "near": 0.053208866104748336,
+   "which": "coordinate-matched",
+   "note": "minimal polynomial submitted with the coordinates"
+  },
+  "exact_decimal": "0.0169369081137710274165274930908969442519033755",
+  "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>−</mo><mn>27</mn><mo>+</mo><mn>9504</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>11520</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>4096</mn><msup><mi>x</mi><mn>6</mn></msup></mrow></math>"
  },
  "status": "record",
  "credit": {
