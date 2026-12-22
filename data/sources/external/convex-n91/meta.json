@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@e3e9fba8ec, convex n=90 (Shuaizhi Cheng).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search replaced one point with 2 new points chosen jointly on a grid and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 169 active triangles. The minimum over all triples was checked in exact rational arithmetic."
 }

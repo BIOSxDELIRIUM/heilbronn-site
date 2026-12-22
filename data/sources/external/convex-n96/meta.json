@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@3447a7c054, circle n=89 (Nathan Sudermann-Merx).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search extended the circle seed to 93 points via intermediate configurations at 91 and 92 points (PR #557), transferred that point set to the convex variant, selected an intermediate arrangement with 94 points, extended the grid beyond the boundary, ranked points by triangle area deficits, built the configuration to reach 96 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 183 active triangles. The minimum over all triples was checked in exact rational arithmetic."
 }
