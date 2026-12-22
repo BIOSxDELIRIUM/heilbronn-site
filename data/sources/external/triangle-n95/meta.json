@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted order-type search with OpenAI Codex, seeded from triangle n=95 at tejstead/heilbronn-site@66c606c (Nathan Sudermann-Merx, refined by Ethan Hendren).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The orientations of triples (0, 46, 58) and (37, 84, 92) (zero-based) were reversed in sequence, with successive linear programming after each flip and high-precision refinement of the tight constraints before truncation to 30 decimal places."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 177 active triangles. The minimum over all triples was checked in exact rational arithmetic."
 }

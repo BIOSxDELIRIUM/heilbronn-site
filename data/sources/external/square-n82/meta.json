@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 3623124479555150279, trial 52219, crop from campaign n=83 ticket initial remove 75",
-  "credit": "Henri Roeck, December 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 151 active triangles. The minimum over all triples was checked in exact rational arithmetic."
 }
