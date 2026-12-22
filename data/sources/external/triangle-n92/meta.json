@@ -1,5 +1,5 @@
 {
- "ref": "Daniel Kim, AI-assisted search with OpenAI Codex, December 2026. Starting configuration by Nathan Sudermann-Merx, triangle n=92, tejstead/heilbronn-site@08527c41baf72805253b17ebe09096d3c70323ab.",
- "credit": "Daniel Kim, December 2026",
- "note": "The search repositioned one point using quadtree screening and used successive linear programming. A high precision residual correction preceded truncation to 30 decimals and exact verification over all triples."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 177 active triangles. The minimum over all triples was checked in exact rational arithmetic."
 }
