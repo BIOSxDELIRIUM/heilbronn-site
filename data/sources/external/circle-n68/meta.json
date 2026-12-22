@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@da0d5c8d6b, circle n=70 (Shuaizhi Cheng).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search selected points for removal based on area deficits, rebuilt the configuration to reach 68 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
+ "credit": "Claude Opus 5.6 with BIOSxDELIRIUM, December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 119 active triangles. The minimum over all triples was checked in exact rational arithmetic and by a Lean 4 kernel certificate."
 }
