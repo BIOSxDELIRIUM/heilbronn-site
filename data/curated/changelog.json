@@ -484,5 +484,11 @@
    "date": "2026-12-14",
    "text": "marked proven. Optimality follows from Gronchi and Longinetti (2008) and Yang and Zeng's seven-point bound for convex bodies (1995), a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof. Zeng and Chen (CASC 2019) may recall the disk cases, but its text was not checked."
   }
+ ],
+ "circle/15": [
+  {
+   "date": "2026-12-24",
+   "text": "The configuration found by David Cantrell is optimal and unique up to disk symmetries; the optimum per unit area is 0.022294272317060829022267797253324108690886…. Computer-assisted proof by the BIOSxDELIRIUM lab (with Claude Opus 5.6). The method and the search program are Rhys Chappell's (Optimal Heilbronn configurations, December 2026); new are the inequalities of the disk at every level of the search, the exact treatment of the last three order types, and a separately written checker that replays every excluded branch in integer arithmetic. AI-assisted; no human referee yet."
+  }
  ]
 }

@@ -361,6 +361,11 @@
    "id": "10.5281/zenodo.24704001",
    "url": "https://doi.org/10.5281/zenodo.24704001",
    "title": "E. Hendren, Small Heilbronn values across containers: bounds, configurations and equality, Zenodo (December 2026)"
+  },
+  "biosxdelirium-2026-circle15": {
+   "kind": "web",
+   "url": "https://github.com/BIOSxDELIRIUM/heilbronn-disk-15/tree/98bc8dda314609295e532b59fa5007488ea83f27",
+   "title": "BIOSxDELIRIUM lab, Fifteen points in a disk: the optimum in Heilbronn's triangle problem, proof, certificates and independent checker (December 2026)"
   }
  },
  "by_config": {
@@ -567,6 +572,9 @@
    "chappell-2026-verification"
   ],
   "circle/15": [
+   "biosxdelirium-2026-circle15",
+   "chappell-2026-cores",
+   "chappell-2026-verification",
    "friedman-circles",
    "mathworld-heilbronn",
    "yang-2026-disk"
@@ -631,7 +639,8 @@
   "circle/5": "hendren-2026-disk8",
   "circle/6": "hendren-2026-disk8",
   "circle/7": "hendren-2026-disk8",
-  "square/11": "correia-2026-square11"
+  "square/11": "correia-2026-square11",
+  "circle/15": "biosxdelirium-2026-circle15"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",
