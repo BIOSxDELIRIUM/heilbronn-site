@@ -174,7 +174,10 @@
    "name": "Mark Beyleveld",
    "date": "August 2006"
   },
-  "proved": null,
+  "proved": {
+   "name": "BIOSxDELIRIUM lab",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Vertically and horizontally symmetric",
   "notes": []
