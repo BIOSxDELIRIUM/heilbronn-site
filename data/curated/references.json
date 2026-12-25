@@ -366,6 +366,11 @@
    "kind": "web",
    "url": "https://github.com/BIOSxDELIRIUM/heilbronn-disk-15/tree/98bc8dda314609295e532b59fa5007488ea83f27",
    "title": "BIOSxDELIRIUM lab, Fifteen points in a disk: the optimum in Heilbronn's triangle problem, proof, certificates and independent checker (December 2026)"
+  },
+  "biosxdelirium-2026-circle16": {
+   "kind": "web",
+   "url": "https://github.com/BIOSxDELIRIUM/heilbronn-disk-16/tree/ec976ca57213e4c49cf6dfb98f2bebec3cb335e0",
+   "title": "BIOSxDELIRIUM lab, Sixteen points in a disk: the optimum in Heilbronn's triangle problem, proof, certificates and independent checker (December 2026)"
   }
  },
  "by_config": {
@@ -580,6 +585,9 @@
    "yang-2026-disk"
   ],
   "circle/16": [
+   "biosxdelirium-2026-circle16",
+   "chappell-2026-cores",
+   "chappell-2026-verification",
    "friedman-circles",
    "mathworld-heilbronn",
    "yang-2026-disk"
@@ -640,7 +648,8 @@
   "circle/6": "hendren-2026-disk8",
   "circle/7": "hendren-2026-disk8",
   "square/11": "correia-2026-square11",
-  "circle/15": "biosxdelirium-2026-circle15"
+  "circle/15": "biosxdelirium-2026-circle15",
+  "circle/16": "biosxdelirium-2026-circle16"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",
